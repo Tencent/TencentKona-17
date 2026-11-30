@@ -20,7 +20,6 @@
  * or visit www.oracle.com if you need additional information or have any
  * questions.
  */
-
 package jdk.vm.ci.code.test;
 
 import jdk.vm.ci.aarch64.AArch64;
