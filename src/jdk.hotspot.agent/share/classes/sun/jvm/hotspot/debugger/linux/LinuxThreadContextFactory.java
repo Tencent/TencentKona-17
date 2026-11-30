@@ -40,7 +40,7 @@ class LinuxThreadContextFactory {
          return new LinuxAMD64ThreadContext(dbg);
       } else if (cpu.equals("loongarch64")) {
          return new LinuxLOONGARCH64ThreadContext(dbg);
-      } else if (cpu.equals("ppc64")) {
+      }  else if (cpu.equals("ppc64")) {
           return new LinuxPPC64ThreadContext(dbg);
       } else  {
         try {
